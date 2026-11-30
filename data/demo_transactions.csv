@@ -1,0 +1,105 @@
+date,description,amount,type,category
+2026-09-02,Spotify Premium,21.90,expense,Assinaturas
+2026-09-02,iCloud+,14.90,expense,Assinaturas
+2026-09-03,Aluguel,1427.61,expense,Moradia
+2026-09-03,Energia elétrica,147.77,expense,Moradia
+2026-09-03,Prime Video,19.90,expense,Assinaturas
+2026-09-04,Netflix,39.90,expense,Assinaturas
+2026-09-04,YouTube Premium,24.90,expense,Assinaturas
+2026-09-04,Academia,89.90,expense,Assinaturas
+2026-09-05,Salário,5900.00,income,Renda
+2026-09-06,Condomínio,329.57,expense,Moradia
+2026-09-07,Internet fibra,100.81,expense,Moradia
+2026-09-08,Posto Avenida,220.00,expense,Transporte
+2026-09-09,Livraria Leitura,64.00,expense,Educação
+2026-09-12,Supermercado Pão de Açúcar,96.00,expense,Alimentação
+2026-09-12,Mercado bairro,56.00,expense,Alimentação
+2026-09-14,Restaurante Sabor Caseiro,78.00,expense,Alimentação
+2026-09-15,Mercado bairro,82.00,expense,Alimentação
+2026-09-15,iFood,54.00,expense,Delivery
+2026-09-15,Uber,31.00,expense,Transporte
+2026-09-15,Drogasil,78.00,expense,Saúde
+2026-09-16,Cinema Kinoplex,68.00,expense,Lazer
+2026-09-16,Café da Praça,18.00,expense,Alimentação
+2026-09-19,iFood,67.00,expense,Delivery
+2026-09-20,Mercado bairro,56.00,expense,Alimentação
+2026-09-23,iFood,51.00,expense,Delivery
+2026-09-23,Uber,26.00,expense,Transporte
+2026-09-23,Drogasil,78.00,expense,Saúde
+2026-09-24,Posto Avenida,180.00,expense,Transporte
+2026-09-24,Livraria Leitura,89.00,expense,Educação
+2026-09-25,Supermercado Pão de Açúcar,185.00,expense,Alimentação
+2026-09-25,iFood,38.00,expense,Delivery
+2026-09-25,Café da Praça,22.00,expense,Alimentação
+2026-09-25,Farmácia Popular,42.00,expense,Saúde
+2026-09-26,iFood,67.00,expense,Delivery
+2026-09-28,Uber,26.00,expense,Transporte
+2026-09-28,Cinema Kinoplex,42.00,expense,Lazer
+2026-09-28,Livraria Leitura,89.00,expense,Educação
+2026-09-29,Supermercado Pão de Açúcar,185.00,expense,Alimentação
+2026-09-29,iFood,67.00,expense,Delivery
+2026-10-02,Energia elétrica,149.76,expense,Moradia
+2026-10-02,Spotify Premium,21.90,expense,Assinaturas
+2026-10-02,Prime Video,19.90,expense,Assinaturas
+2026-10-03,Internet fibra,99.97,expense,Moradia
+2026-10-03,iCloud+,14.90,expense,Assinaturas
+2026-10-03,Academia,89.90,expense,Assinaturas
+2026-10-05,Salário,5900.00,income,Renda
+2026-10-05,Aluguel,1437.45,expense,Moradia
+2026-10-05,Condomínio,325.40,expense,Moradia
+2026-10-05,Netflix,39.90,expense,Assinaturas
+2026-10-05,YouTube Premium,24.90,expense,Assinaturas
+2026-10-08,Uber,26.00,expense,Transporte
+2026-10-09,iFood,79.00,expense,Delivery
+2026-10-10,Drogasil,78.00,expense,Saúde
+2026-10-10,Livraria Leitura,89.00,expense,Educação
+2026-10-10,Livraria Leitura,64.00,expense,Educação
+2026-10-11,iFood,51.00,expense,Delivery
+2026-10-12,Mercado bairro,82.00,expense,Alimentação
+2026-10-14,Restaurante Sabor Caseiro,78.00,expense,Alimentação
+2026-10-18,Mercado bairro,114.00,expense,Alimentação
+2026-10-20,Freelance design,450.00,income,Renda
+2026-10-20,Uber,18.00,expense,Transporte
+2026-10-21,iFood,38.00,expense,Delivery
+2026-10-23,Cinema Kinoplex,42.00,expense,Lazer
+2026-10-24,Supermercado Pão de Açúcar,96.00,expense,Alimentação
+2026-10-25,Posto Avenida,220.00,expense,Transporte
+2026-10-25,Cinema Kinoplex,68.00,expense,Lazer
+2026-10-25,Farmácia Popular,42.00,expense,Saúde
+2026-10-27,Café da Praça,18.00,expense,Alimentação
+2026-10-28,Cinema Kinoplex,68.00,expense,Lazer
+2026-10-29,Uber,18.00,expense,Transporte
+2026-10-30,iFood,54.00,expense,Delivery
+2026-10-30,Café da Praça,22.00,expense,Alimentação
+2026-11-02,Energia elétrica,143.12,expense,Moradia
+2026-11-02,YouTube Premium,24.90,expense,Assinaturas
+2026-11-02,iCloud+,14.90,expense,Assinaturas
+2026-11-03,Aluguel,1450.00,expense,Moradia
+2026-11-03,Prime Video,19.90,expense,Assinaturas
+2026-11-03,Academia,89.90,expense,Assinaturas
+2026-11-04,Spotify Premium,21.90,expense,Assinaturas
+2026-11-05,Salário,5900.00,income,Renda
+2026-11-07,Condomínio,311.63,expense,Moradia
+2026-11-07,Internet fibra,100.48,expense,Moradia
+2026-11-07,Netflix,39.90,expense,Assinaturas
+2026-11-07,Mercado bairro,82.00,expense,Alimentação
+2026-11-09,Mercado bairro,56.00,expense,Alimentação
+2026-11-09,Café da Praça,18.00,expense,Alimentação
+2026-11-10,iFood,51.00,expense,Delivery
+2026-11-12,Uber,18.00,expense,Transporte
+2026-11-13,Supermercado Pão de Açúcar,132.00,expense,Alimentação
+2026-11-13,Posto Avenida,220.00,expense,Transporte
+2026-11-14,Uber,22.00,expense,Transporte
+2026-11-14,Cinema Kinoplex,42.00,expense,Lazer
+2026-11-14,Restaurante Sabor Caseiro,78.00,expense,Alimentação
+2026-11-19,iFood,67.00,expense,Delivery
+2026-11-19,Drogasil,36.00,expense,Saúde
+2026-11-21,Drogasil,78.00,expense,Saúde
+2026-11-25,iFood,43.00,expense,Delivery
+2026-11-25,Café da Praça,22.00,expense,Alimentação
+2026-11-25,Farmácia Popular,42.00,expense,Saúde
+2026-11-26,iFood,54.00,expense,Delivery
+2026-11-26,Uber,18.00,expense,Transporte
+2026-11-27,Livraria Leitura,89.00,expense,Educação
+2026-11-28,Supermercado Pão de Açúcar,185.00,expense,Alimentação
+2026-11-29,Drogasil,78.00,expense,Saúde
